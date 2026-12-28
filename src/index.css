@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+:root {
+    --c1: #121214;
+    --c2: #7C3AED;
+    --c3: #F97316;
+    --c4: #FFFFFF;
+}
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
